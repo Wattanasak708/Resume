@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume – Wattasak Phetphoo
+
+  </title>
+  <!-- Bootstrap 5.3.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR (no Employment link) -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Resume</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HEADER / HERO -->
+  <header class="container py-4">
+    <div class="row g-4 align-items-center">
+      <div class="col-12 col-md-3 text-center">
+        <img class="avatar img-fluid" src="favicon.jpg" alt="Profile photo">
+      </div>
+      <div class="col-12 col-md-9">
+        <h1 class="mb-1">Wattasak Phetphoo</h1>
+        <div class="text">
+          Faculty of Engineering and Technology •
+          Department <em>Digital and Information Technology</em> •
+          Academy <a href="http://pim.ac.th" target="_blank" rel="noopener">Panyapiwat Institute of Management</a>
+        </div>
+        <hr class="my-3">
+        <p class="mb-0">
+          Motivated aspiring 3D Modeler seeking an internship to bridge the gap between academic knowledge and industry practice,
+          with a focus on technical excellence and effective team collaboration.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="container pb-4">
+    <div>
+      <h2 class="section-title">About Me</h2>
+      <div class="card glass">
+        <div class="card-body">
+          <p class="mb-0">
+            I am a second-year student passionate about 3D modeling.
+            Currently, I am refining my skills in Blender to achieve professional proficiency.
+            I highly value teamwork, responsibility, and continuous self-improvement,
+            with a clear career goal of becoming a professional 3D Modeler.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="container pb-4">
+    <h2 class="section-title">Education</h2>
+    <div class="card glass">
+      <div class="card-body">
+        <div class="row">
+          <div class="col-12">
+            <div class="d-flex flex-column flex-md-row justify-content-between">
+              <div>
+                <div class="text">Panyapiwat Institute of Management (PIM)</div>
+                <div class="text">Faculty of Engineering and Technology • Department Digital and Information Technology</div>
+              </div>
+              <div class="text">June 2024 – Present</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS & PROJECTS -->
+   <div>
+  <section id="skills" class="container pb-4">
+    <h2 class="section-title">Skills & Tool & Projects </h2>
+    <div class="card glass mb-3">
+      <div class="card-body">
+        <div class="d-flex flex-wrap gap-2">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">MySQL</span>
+          <span class="chip">Analytical Thinking</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="d-flex flex-wrap gap-2">
+          <span class="chip">GitHub</span>
+          <span class="chip">Figma</span>
+          <span class="chip">Netbeans</span>
+        </div>
+      </div>
+    </div>
+    
+  <!-- CONTACT -->
+  <section id="contact" class="container pb-5">
+    <h2 class="section-title">Contact</h2>
+    <div class="card glass">
+      <div class="card-body">
+        <ol class="mb-0">
+          <li>niversity Email:
+            6xxxxxxx
+            <svg class="favicon.jpg" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M8 12a4 4 0 1 0 8 0v2" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M16 14c0 2-1 4-4 4" fill="none" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            pim.ac.th
+          </li>
+          <li>Phone: 094-XXX-XXXX</li>
+          <li>ddress:Bangkok, Thailand</li>
+          <li>GitHub: <a href="https://github.com/Wattanasak708" target="_blank" rel="noopener">github.com/Wattanasak</a></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <footer class="container text-center text-muted pb-4">
+    © <span id="y"></span> Thammalak Phutthathamma •
+    <a href="http://pim.ac.th" target="_blank" rel="noopener">PIM</a>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
